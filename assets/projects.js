@@ -1,0 +1,202 @@
+// Portfolio content. Edit this file to add, remove, or reorder projects.
+// Each image path is relative to index.html. The first image is the cover.
+window.PROJECTS = [
+  {
+    id: "offroad-wheel",
+    no: "01",
+    title: "Off-Road Wheel Redesign",
+    type: "Assembly redesign",
+    tools: ["SOLIDWORKS", "Cut patterns", "Lug tread"],
+    summary:
+      "A Baja-style wheel reworked for off-road looks and grip: the wheel center went from round windows to eight split spokes, and the tire gained a staggered knobby tread, all without changing its outside size or how it bolts up.",
+    details: [
+      "Replaced the eight round windows and triangle pockets in the wheel center with eight 22 mm split spokes, each lined up with a lug hole and split by a 6 mm slot.",
+      "Kept the hub, lug holes, spot faces, 15-bolt outer flange and scalloped edge, so the new center bolts up exactly like the old one.",
+      "Filleted every window edge at 1.5 mm and switched the finish from gold to satin black. The old window features are suppressed, not deleted, so the original design comes back in one step.",
+      "Added 24 pairs of staggered knobby lugs, 19 mm tall with a 5° draft. I lowered the tire body underneath the lugs so the outside diameter and width stayed the same.",
+      "Next revision: reseat the tire on the rim bead to clear an overlap the original model already had, and run FEA on the thinner spoke legs."
+    ],
+    specs: [
+      ["Spokes", "8 split, 22 mm wide"],
+      ["Edge fillets", "1.5 mm"],
+      ["Wheel center mass", "1.05 kg"],
+      ["Tread", "24 lug pairs, 19 mm, 5° draft"],
+      ["Tire size (unchanged)", "Ø533.4 × 203.6 mm"],
+      ["Tire mass", "6.63 kg"]
+    ],
+    images: [
+      { src: "assets/img/rim-1.webp", alt: "Finished off-road wheel with a black split-spoke center and knobby tread tire" },
+      { src: "assets/img/rim-2.webp", alt: "Satin black wheel center plate with eight split spokes, shown in isometric view" },
+      { src: "assets/img/rim-3.webp", alt: "Top view of the new split-spoke wheel center pattern" },
+      { src: "assets/img/rim-5.webp", alt: "The original wheel center design with round windows and triangle pockets, before the redesign" },
+      { src: "assets/img/rim-4.webp", alt: "Tire with staggered knobby lugs and shoulder blocks" }
+    ]
+  },
+  {
+    id: "wheel-linkage",
+    no: "02",
+    title: "Wheel Linkage Assembly",
+    type: "Assembly",
+    tools: ["SOLIDWORKS", "Mates", "Motion check"],
+    summary:
+      "An eight-part mechanism where a rotating wheel drives a piston through a pair of links. I modeled each component, then mated the assembly so the whole linkage moves as one system.",
+    details: [
+      "Built eight parts: base, rail lid, wheel, small link, large link, cylinder connector, piston cylinder and piston.",
+      "Constrained the assembly with concentric, coincident and tangent mates, and corrected a flipped tangent mate that sent the link to the wrong side of the wheel.",
+      "Ran interference detection and swept the wheel through its range to confirm the links never collide.",
+      "Measured the piston bore position against the drive angle A, for example X = 31.05 mm at A = 9°."
+    ],
+    specs: [
+      ["Components", "8 parts"],
+      ["Mate errors", "0"],
+      ["Interferences", "0"],
+      ["Bore offset at A = 9°", "31.05 mm"]
+    ],
+    images: [
+      { src: "assets/img/linkage-1.webp", alt: "Isometric view of the wheel linkage assembly with a blue wheel, links and vertical rail" },
+      { src: "assets/img/linkage-2.webp", alt: "Wheel linkage assembly rotated, showing the wheel in red and the links from the side" },
+      { src: "assets/img/linkage-3.webp", alt: "Front view of the wheel linkage assembly with the piston arm extended" }
+    ]
+  },
+  {
+    id: "spoked-wheel",
+    no: "03",
+    title: "Spoked Wheel",
+    type: "Part",
+    tools: ["SOLIDWORKS", "Revolve", "Circular pattern"],
+    summary:
+      "A revolved rim and hub with fifteen spoke openings. One cut is patterned about the wheel axis, so the spoke count is a single edit instead of fifteen.",
+    details: [
+      "Revolved the rim, web and hub from a single half-section profile.",
+      "Cut one spoke opening, then used a circular pattern about the wheel axis to create all fifteen.",
+      "Rebuilt the feature tree without errors and checked mass properties against the target value."
+    ],
+    specs: [
+      ["Spoke openings", "15× circular pattern"],
+      ["Mass", "63,388.72 g"],
+      ["Rebuild errors", "0"]
+    ],
+    images: [
+      { src: "assets/img/wheel-1.webp", alt: "Spoked wheel with fifteen openings shown in isometric view" },
+      { src: "assets/img/wheel-3.webp", alt: "The revolved wheel body before the spoke openings were cut" },
+      { src: "assets/img/wheel-2.webp", alt: "Spoked wheel from a second angle showing the hub" }
+    ]
+  },
+  {
+    id: "flange-body",
+    no: "04",
+    title: "Bolted Flange Body",
+    type: "Parametric part",
+    tools: ["SOLIDWORKS", "Global variables", "Hole pattern"],
+    summary:
+      "A revolved body with a through slot, quarter cut, nine-hole bolt pattern and an end pocket. Three global variables drive the key dimensions, so the whole part resizes from the equations table.",
+    details: [
+      "Revolved the stepped body and added R2 fillets on the shoulders.",
+      "Cut a through slot and a quarter section, then placed 9 × Ø7.5 mm holes on a Ø64 mm pitch circle at 30° spacing.",
+      "Added an end relief and a 10 mm deep pocket with an R1 fillet around its floor.",
+      "Linked the length and step dimensions to global variables A, B and C, then rebuild-tested with new values before restoring the originals."
+    ],
+    specs: [
+      ["Bolt pattern", "9 × Ø7.5 on Ø64 PCD"],
+      ["Driving variables", "A, B, C"],
+      ["Mass", "2,762.44 g"]
+    ],
+    images: [
+      { src: "assets/img/flange-0.webp", alt: "Isometric view of the flange body showing the stepped cylinder, bolt holes and end pocket" },
+      { src: "assets/img/flange-2.webp", alt: "End view of the flange body with the nine-hole bolt circle and quarter cut" },
+      { src: "assets/img/flange-1.webp", alt: "Flange body showing the through slot along its length" },
+      { src: "assets/img/flange-4.webp", alt: "Side view of the flange body showing the stepped profile and quarter cut" }
+    ]
+  },
+  {
+    id: "param-bracket",
+    no: "05",
+    title: "Parametric Bracket",
+    type: "Parametric part",
+    tools: ["SOLIDWORKS", "Equations", "Design intent"],
+    summary:
+      "A curved bracket with a slotted base and keyed tabs, built so its dependent dimensions follow three global variables. Change one value and the geometry updates without breaking.",
+    details: [
+      "Modeled the curved body, slotted base and keyed tabs from fully defined sketches.",
+      "Linked every dependent dimension to global variables A, B and C through the equations manager.",
+      "Rebuild-tested with alternate values to prove the design intent holds, then restored the drawing values."
+    ],
+    specs: [
+      ["Driving variables", "A, B, C"],
+      ["Mass", "1,233.92 g"],
+      ["Rebuild test", "Passed"]
+    ],
+    images: [
+      { src: "assets/img/bracket-1.webp", alt: "Isometric view of the parametric bracket with its slotted base and tabs" },
+      { src: "assets/img/bracket-2.webp", alt: "Rear view of the parametric bracket showing the curved body" }
+    ]
+  },
+  {
+    id: "brick",
+    no: "06",
+    title: "Interlocking Brick",
+    type: "Part",
+    tools: ["SOLIDWORKS", "Shell", "Fully defined sketches"],
+    summary:
+      "A 2 × 4 building brick modeled from an isometric and a section view, including the hollow studs, underside tubes and the ribs you only see from below.",
+    details: [
+      "Built the shell, eight hollow studs, three underside tubes, wall ribs and a centre rib.",
+      "Used seven fully defined sketches so nothing can drift when dimensions change.",
+      "Inferred the stud cap thickness and centre-rib clearance from the section view where the drawing left them implicit."
+    ],
+    specs: [
+      ["Envelope", "31.8 × 15.8 × 11.4 mm"],
+      ["Volume", "2,212.04 mm³"],
+      ["Sketches", "7, fully defined"]
+    ],
+    images: [
+      { src: "assets/img/brick-1.webp", alt: "Isometric view of the 2 by 4 brick with eight studs" },
+      { src: "assets/img/brick-2.webp", alt: "Underside of the brick showing three tubes and the internal ribs" }
+    ]
+  },
+  {
+    id: "crank-linkage",
+    no: "07",
+    title: "Crank Linkage Assembly",
+    type: "Assembly",
+    tools: ["SOLIDWORKS", "Mates", "Mass properties"],
+    summary:
+      "A crossed-arm linkage with a piston riding in a cylinder. I re-mated the assembly from scratch and used mass properties to locate its center of mass at a given drive angle.",
+    details: [
+      "Replaced the original mates and added the missing components and constraints.",
+      "Drove the mechanism to angle A = 65 and read the assembly center of mass.",
+      "Validated the setup by matching a published reference value at A = 39 exactly."
+    ],
+    specs: [
+      ["Center of mass X", "444.72 mm"],
+      ["Center of mass Y", "118.58 mm"],
+      ["Center of mass Z", "−21.04 mm"],
+      ["Interferences", "0"]
+    ],
+    images: [
+      { src: "assets/img/crank-1.webp", alt: "Crank linkage assembly with red crossed arms, a yellow rail and a green piston" }
+    ]
+  },
+  {
+    id: "fixture-block",
+    no: "08",
+    title: "Rail Fixture Block",
+    type: "Part",
+    tools: ["SOLIDWORKS", "Extrude", "Fully defined"],
+    summary:
+      "Two base rails, a square top plate with a Ø45 mm bore and two end blocks, modeled from a single isometric view as one fully defined solid body.",
+    details: [
+      "Read every dimension off a single isometric drawing and sketched each feature fully defined.",
+      "Extruded the base rails, top plate and end blocks as one body, then cut the Ø45 mm through hole.",
+      "Checked the bounding box and volume against the drawing."
+    ],
+    specs: [
+      ["Envelope", "155 × 30 × 116 mm"],
+      ["Bore", "Ø45 mm through"],
+      ["Volume", "295,295.69 mm³"]
+    ],
+    images: [
+      { src: "assets/img/fixture-1.webp", alt: "Isometric view of the rail fixture block with a round hole through the top plate" }
+    ]
+  }
+];
