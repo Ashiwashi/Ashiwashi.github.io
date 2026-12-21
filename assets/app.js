@@ -90,8 +90,12 @@
   sheet.addEventListener("close", () => { if (history.replaceState) history.replaceState(null, "", location.pathname + location.search); });
 
   // Deep link: /#spoked-wheel opens that project directly
-  const hash = location.hash.slice(1);
-  if (projects.some((p) => p.id === hash)) open(hash);
+  const openFromHash = () => {
+    const hash = location.hash.slice(1);
+    if (projects.some((p) => p.id === hash)) open(hash);
+  };
+  openFromHash();
+  addEventListener("hashchange", openFromHash);
 
   /* Scroll reveal (opacity only) */
   const items = document.querySelectorAll(".reveal");

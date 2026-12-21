@@ -2,8 +2,41 @@
 // Each image path is relative to index.html. The first image is the cover.
 window.PROJECTS = [
   {
-    id: "offroad-wheel",
+    id: "baja-buggy",
     no: "01",
+    title: "Baja Buggy — Full Vehicle Assembly",
+    type: "Featured assembly",
+    tools: ["SOLIDWORKS", "Spaceframe", "Ackermann steering"],
+    summary:
+      "A complete off-road Baja buggy built around my redesigned split-spoke wheels and knobby tires: a 57-tube spaceframe chassis, centered rack-and-pinion steering with opposite-hand front corners, rear live-axle drivetrain, coilover suspension, and 26-panel glossy red bodywork.",
+    details: [
+      "Cleaned up the steering subassembly by removing a duplicate nested steering system, swapping the Toolbox rack for the pinned ash_2_rack.SLDPRT, and centering it inside Housing_v2 for ±54.6 mm of symmetric travel.",
+      "Built an independent opposite-hand right front corner (Ashwath_rimdesign_RHS.SLDASM) by mirroring the steering arm, upright, caliper, and bracket with MirrorPart2 so both wheels steer cleanly in the same direction instead of fighting each other.",
+      "Verified positive Ackermann steering across ±40 mm of rack travel: 30.44° inside wheel / 22.97° outside wheel, exact mirror symmetry, and clean return to 0.00°.",
+      "Modeled a 57-tube gunmetal steel spaceframe chassis with flat-capped perpendicular extruded cylinders (eliminating sweep artifacts) plus a 4 mm floor skid plate, widened A-pillars around the steering wheel, and zero collisions against steering, tie rods, or wheels.",
+      "Added Baja-red double A-arms, silver front and rear coilovers with red coil rings, matching 52-part rear wheels on a wider 1100 mm track, rear live axle with CV boots, differential, engine block, twin stainless exhausts, front/rear stinger bumpers, and a racing bucket seat.",
+      "Wrapped the chassis in 26 styled exterior panels: curved hood cowl trimmed to clear the steering shaft, smooth circular-arc front and rear fenders with matte-black lip trim, full-length cockpit side panels, roof panel with visor brow, rear wing, and a roof-mounted LED light bar.",
+      "Lowered the steering wheel 392 mm and pulled it 282 mm back into the cockpit using a shortened intermediate shaft (steeringShaftextension_Short.SLDPRT), verified visually continuous with 47/47 solved mates and 0 chassis/body collisions. Next step: relink the upper U-joint for live rim-to-pinion rotation and run FEA on the chassis and suspension tabs."
+    ],
+    specs: [
+      ["Wheelbase", "1,561 mm (61.5 in)"],
+      ["Track (front / rear)", "1,039 / 1,100 mm"],
+      ["Ackermann (±40 mm rack)", "30.44° / 22.97°"],
+      ["Chassis", "57 tubes + 4 mm skid"],
+      ["Exterior bodywork", "26 panels, red / black"],
+      ["Mates / collisions", "47 solved, 0 errors"]
+    ],
+    images: [
+      { src: "assets/img/buggy-1.webp", alt: "Front three-quarter view of the completed Baja buggy with red bodywork, LED light bar, roll cage and knobby tires" },
+      { src: "assets/img/buggy-2.webp", alt: "Rear three-quarter view showing twin exhausts, rear wing, red valve cover, coilovers and flared rear fenders" },
+      { src: "assets/img/buggy-3.webp", alt: "Side profile showing the lowered steering wheel, bucket seat, wheelbase and full-length side panels" },
+      { src: "assets/img/buggy-4.webp", alt: "Front view showing symmetric dual wheels, double A-arms, bull-bar bumper, LED light bar and centered steering wheel" },
+      { src: "assets/img/buggy-5.webp", alt: "Top view showing chassis symmetry, tie-rod layout, wider rear stance and roof scoop" }
+    ]
+  },
+  {
+    id: "offroad-wheel",
+    no: "02",
     title: "Off-Road Wheel Redesign",
     type: "Assembly redesign",
     tools: ["SOLIDWORKS", "Cut patterns", "Lug tread"],
@@ -34,7 +67,7 @@ window.PROJECTS = [
   },
   {
     id: "wheel-linkage",
-    no: "02",
+    no: "03",
     title: "Wheel Linkage Assembly",
     type: "Assembly",
     tools: ["SOLIDWORKS", "Mates", "Motion check"],
@@ -60,7 +93,7 @@ window.PROJECTS = [
   },
   {
     id: "spoked-wheel",
-    no: "03",
+    no: "04",
     title: "Spoked Wheel",
     type: "Part",
     tools: ["SOLIDWORKS", "Revolve", "Circular pattern"],
@@ -84,7 +117,7 @@ window.PROJECTS = [
   },
   {
     id: "flange-body",
-    no: "04",
+    no: "05",
     title: "Bolted Flange Body",
     type: "Parametric part",
     tools: ["SOLIDWORKS", "Global variables", "Hole pattern"],
@@ -110,7 +143,7 @@ window.PROJECTS = [
   },
   {
     id: "param-bracket",
-    no: "05",
+    no: "06",
     title: "Parametric Bracket",
     type: "Parametric part",
     tools: ["SOLIDWORKS", "Equations", "Design intent"],
@@ -133,7 +166,7 @@ window.PROJECTS = [
   },
   {
     id: "brick",
-    no: "06",
+    no: "07",
     title: "Interlocking Brick",
     type: "Part",
     tools: ["SOLIDWORKS", "Shell", "Fully defined sketches"],
@@ -156,7 +189,7 @@ window.PROJECTS = [
   },
   {
     id: "crank-linkage",
-    no: "07",
+    no: "08",
     title: "Crank Linkage Assembly",
     type: "Assembly",
     tools: ["SOLIDWORKS", "Mates", "Mass properties"],
@@ -179,7 +212,7 @@ window.PROJECTS = [
   },
   {
     id: "fixture-block",
-    no: "08",
+    no: "09",
     title: "Rail Fixture Block",
     type: "Part",
     tools: ["SOLIDWORKS", "Extrude", "Fully defined"],
