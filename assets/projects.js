@@ -2,8 +2,39 @@
 // Each image path is relative to index.html. The first image is the cover.
 window.PROJECTS = [
   {
-    id: "baja-buggy",
+    id: "honda-atv",
     no: "01",
+    title: "Honda-Style 4x4 Utility ATV",
+    type: "Featured assembly",
+    tools: ["SOLIDWORKS", "Ackermann steering", "Multi-body modeling"],
+    summary:
+      "A utility 4x4 ATV built from scratch in SOLIDWORKS around a Rubicon-inspired silhouette: twin-tube steel frame, independent double A-arm suspension, steerable handlebar column with pod headlight, tubular steel racks, brush-guard bumper, 25-inch knobby tires, and glossy red/charcoal bodywork.",
+    details: [
+      "Modeled the twin-tube steel chassis, 4 mm underbelly skid plate, front and rear double A-arms, coilover shocks with red upper caps, front and rear differentials, CV half-shafts with rubber boots, longitudinal 518cc-style engine block, and high-mounted brushed-stainless exhaust and muffler.",
+      "Built 25-inch (Ø635 mm) knobby ATV tires (220 mm front, 255 mm rear) mounted on 12-inch satin gunmetal 8-split-spoke rims with chrome lug nuts and visible brake rotors.",
+      "Shaped 32 bodywork solids with glossy Honda-red fenders, fuel tank shroud, and mid-side fairings paired with matte charcoal arch flares, enclosed footwells, headlight pockets, a sculpted black vinyl saddle seat, twin recessed white headlights, amber side reflectors, and a red rear tail bar.",
+      "Added a heavy-duty multi-bar front brush guard, front and rear tubular steel cargo racks with deck pads, and a rear tow grab bar (60 bodies total).",
+      "Assembled the steerable 18° rake handlebar column with swept grips, control pods, brake levers, backlit LCD dash, and pod headlight, plus Ackermann-angled front knuckles and 357.6 mm tie rods. Posed at a +22° left turn (wheel L = +24.51°, wheel R = +19.94°) with circular Ø348 mm wheel-well clearances for 0 wheel-to-body collisions and 3/3 solved mates (0 errors). Next step: add live gear/pin coupling mates so dragging the grips drives both wheels automatically."
+    ],
+    specs: [
+      ["Wheelbase / Track", "1,295 / 950 mm"],
+      ["Tires (Ø635 mm)", "220 F / 255 R mm"],
+      ["Ackermann (+22° turn)", "24.51° L / 19.94° R"],
+      ["Chassis & racks", "155+ structural bodies"],
+      ["Bodywork", "32 solids, red / charcoal"],
+      ["Mates / turn clash", "3 solved, 0 errors, 0 hits"]
+    ],
+    images: [
+      { src: "assets/img/atv-1.webp", alt: "Front three-quarter view of the Honda-style 4x4 ATV with red bodywork, steel racks, brush guard, pod headlight and knobby tires" },
+      { src: "assets/img/atv-2.webp", alt: "Rear three-quarter view showing rear tubular cargo rack, red fenders, independent rear shocks, differential and exhaust" },
+      { src: "assets/img/atv-3.webp", alt: "Side profile showing the pod headlight, saddle seat, enclosed footwell, amber fender reflector, red shock caps and muffler" },
+      { src: "assets/img/atv-4.webp", alt: "Front view showing the multi-bar brush guard, twin recessed headlights, double A-arms, coilovers and turned handlebars" },
+      { src: "assets/img/atv-5.webp", alt: "Top view showing the front and rear steel cargo racks and +22 degree left-turned handlebars and pod headlight" }
+    ]
+  },
+  {
+    id: "baja-buggy",
+    no: "02",
     title: "Baja Buggy — Full Vehicle Assembly",
     type: "Featured assembly",
     tools: ["SOLIDWORKS", "Spaceframe", "Ackermann steering"],
@@ -36,7 +67,7 @@ window.PROJECTS = [
   },
   {
     id: "offroad-wheel",
-    no: "02",
+    no: "03",
     title: "Off-Road Wheel Redesign",
     type: "Assembly redesign",
     tools: ["SOLIDWORKS", "Cut patterns", "Lug tread"],
@@ -67,7 +98,7 @@ window.PROJECTS = [
   },
   {
     id: "wheel-linkage",
-    no: "03",
+    no: "04",
     title: "Wheel Linkage Assembly",
     type: "Assembly",
     tools: ["SOLIDWORKS", "Mates", "Motion check"],
@@ -93,7 +124,7 @@ window.PROJECTS = [
   },
   {
     id: "spoked-wheel",
-    no: "04",
+    no: "05",
     title: "Spoked Wheel",
     type: "Part",
     tools: ["SOLIDWORKS", "Revolve", "Circular pattern"],
@@ -117,7 +148,7 @@ window.PROJECTS = [
   },
   {
     id: "flange-body",
-    no: "05",
+    no: "06",
     title: "Bolted Flange Body",
     type: "Parametric part",
     tools: ["SOLIDWORKS", "Global variables", "Hole pattern"],
@@ -143,7 +174,7 @@ window.PROJECTS = [
   },
   {
     id: "param-bracket",
-    no: "06",
+    no: "07",
     title: "Parametric Bracket",
     type: "Parametric part",
     tools: ["SOLIDWORKS", "Equations", "Design intent"],
@@ -166,7 +197,7 @@ window.PROJECTS = [
   },
   {
     id: "brick",
-    no: "07",
+    no: "08",
     title: "Interlocking Brick",
     type: "Part",
     tools: ["SOLIDWORKS", "Shell", "Fully defined sketches"],
@@ -189,7 +220,7 @@ window.PROJECTS = [
   },
   {
     id: "crank-linkage",
-    no: "08",
+    no: "09",
     title: "Crank Linkage Assembly",
     type: "Assembly",
     tools: ["SOLIDWORKS", "Mates", "Mass properties"],
@@ -212,7 +243,7 @@ window.PROJECTS = [
   },
   {
     id: "fixture-block",
-    no: "09",
+    no: "10",
     title: "Rail Fixture Block",
     type: "Part",
     tools: ["SOLIDWORKS", "Extrude", "Fully defined"],
